@@ -1,0 +1,130 @@
+@page {
+    margin: 140px 40px 80px 40px;  /* top, right, bottom, left */
+    size: A4;
+}
+
+body {
+    font-family: DejaVu Sans, Arial, sans-serif;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+
+/* ===== HEADER (FIXED TOP) ===== */
+.page-header {
+    position: fixed;
+    top: -100px;
+    left: 0;
+    right: 0;
+    height: 110px;
+    padding: 20px 40px 0 40px;
+    background: #fff;
+    z-index: 1000;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    max-height: 65px;
+}
+
+.invoice-info {
+    text-align: right;
+    font-size: 13px;
+}
+
+.bill-to {
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* ===== FOOTER (FIXED BOTTOM) ===== */
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 90px;
+    padding: 10px 20px;
+    background: #fff;
+    border-top: 1.5px solid #000;
+    font-size: 11px;
+    z-index: 1000;
+}
+
+.footer-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.footer-table td {
+    border: none;
+    padding: 5px 0;
+}
+
+.left-col {
+    width: 50%;
+}
+
+.right-col {
+    width: 50%;
+    text-align: right;
+}
+
+/* ===== CONTENT AREA ===== */
+.table-container {
+    width: 100%;
+    padding-top: 130px;    /* Keep header clear */
+    padding-bottom: 80px;  /* Keep footer clear */
+    display: flex;
+    justify-content: center;
+}
+
+.items-table {
+    width: 92%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 10px 8px;
+}
+
+th {
+    background: #f0f0f0;
+}
+
+/* Column alignment */
+td:nth-child(1), th:nth-child(1) { text-align: left; }
+td:nth-child(2), th:nth-child(2) { text-align: center; }
+td:nth-child(n+3), th:nth-child(n+3) { text-align: right; }
+
+/* ===== TOTALS SECTION ===== */
+.totals-wrapper {
+    padding: 10px 40px;
+}
+
+.totals-table {
+    width: 40%;
+    float: right;
+    font-size: 13px;
+}
+
+.totals-table td {
+    border: none;
+    padding: 6px 0;
+}
+
+.border-top {
+    border-top: 2px solid #000;
+    padding-top: 10px !important;
+}
+
+.fw-bold { font-weight: bold; }
+.fs-18 { font-size: 18px; }
